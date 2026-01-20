@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Chucks Clothing Concept</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #222;
+            background-color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #000;
+            color: #fff;
+            padding: 25px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            padding: 100px 60px;
+            background: #f4f4f4;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        section {
+            padding: 70px 60px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service-box {
+            border: 1px solid #ddd;
+            padding: 25px;
+            border-radius: 6px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery div {
+            background: #eaeaea;
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .contact {
+            background: #000;
+            color: #fff;
+            padding: 60px;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        footer {
+            background: #111;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                margin-top: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ST. CHUCKS CLOTHING CONCEPT</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Luxury Fashion. Timeless Design.</h2>
+    <p>
+        St. Chucks Clothing Concept delivers bespoke tailoring and contemporary fashion
+        crafted with precision, quality, and confidence.
+    </p>
+</section>
+
+<section id="about">
+    <h3>About Us</h3>
+    <p>
+        St. Chucks Clothing Concept is a professional fashion design brand focused on
+        delivering premium garments that combine classic tailoring with modern style.
+        Every piece is designed to fit perfectly and speak confidence.
+    </p>
+</section>
+
+<section id="services">
+    <h3>Our Services</h3>
+    <div class="services">
+        <div class="service-box">
+            <h4>Bespoke & Custom Designs</h4>
+            <p>Personalized outfits tailored to your body, taste, and occasion.</p>
+        </div>
+        <div class="service-box">
+            <h4>Ready-to-Wear</h4>
+            <p>Stylish collections available in standard sizes without compromise.</p>
+        </div>
+        <div class="service-box">
+            <h4>Bridal & Occasion Wear</h4>
+            <p>Elegant designs for weddings and special events.</p>
+        </div>
+        <div class="service-box">
+            <h4>Corporate & Casual Wear</h4>
+            <p>Professional outfits for work and everyday confidence.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h3>Gallery</h3>
+    <div class="gallery">
+        <div>Design Sample</div>
+        <div>Design Sample</div>
+        <div>Design Sample</div>
+        <div>Design Sample</div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h3>Contact Us</h3>
+    <p>📞 Phone: +234 XXX XXX XXXX</p>
+    <p>📧 Email: info@stchucksclothing.com</p>
+    <p>📍 Location: Nigeria</p>
+</section>
+
+<footer>
+    © 2026 St. Chucks Clothing Concept. All Rights Reserved.
+</footer>
+
+</body>
+</html>
